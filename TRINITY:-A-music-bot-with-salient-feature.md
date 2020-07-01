@@ -41,8 +41,6 @@ Some keyfeature of the bot are:
 
  `invite` -> Bot invite link
 
- `ping` -> Bot ping
-
  `feedback` -> To provide feedback
 
 ## [SUPPORT SERVER](https://discord.gg/jDj4K4Y)
